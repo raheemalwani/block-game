@@ -1,0 +1,8 @@
+{
+  "name": "Block Buster",
+  "description": "A high-octane, neon-infused arcade puzzle game featuring falling blocks, explosive line clears, and a rhythmic gameplay experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
